@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  nowkie-bot:
+    build: .
+    container_name: nowkie_ai_bot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./state.json:/app/state.json
